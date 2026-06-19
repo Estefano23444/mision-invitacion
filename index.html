@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ff6b9d" />
+  <title>Feliz Primer Mes, mi amor 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💖</text></svg>" />
+</head>
+<body>
+  <!-- Corazones flotantes de fondo -->
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+  <!-- ===== PANTALLA 1: LOGIN ===== -->
+  <section class="screen login active" id="login-screen">
+    <div class="card login-card">
+      <div class="lock">🔐</div>
+      <h1 class="title">Acceso especial</h1>
+      <p class="subtitle">Para entrar necesitas escribir el<br /><strong>nombre más lindo del mundo</strong>...</p>
+      <p class="hint">Pista: es el de ella 😉💕</p>
+
+      <form id="login-form" autocomplete="off">
+        <input
+          type="text"
+          id="name-input"
+          class="name-input"
+          placeholder="Escribe su nombre aquí..."
+          aria-label="Nombre más lindo del mundo"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button type="submit" class="btn btn-primary" id="enter-btn">Entrar 💗</button>
+      </form>
+
+      <p class="login-msg" id="login-msg"></p>
+    </div>
+  </section>
+
+  <!-- ===== PANTALLA 2: RULETA ===== -->
+  <section class="screen roulette" id="roulette-screen">
+    <h1 class="big-title">Feliz Primer Mes,<br />mi amor 💖</h1>
+    <p class="roulette-intro">Esta es la cita que vamos a recrear...<br />gira la ruleta para descubrir cada momento 🎡</p>
+
+    <div class="wheel-area">
+      <div class="pointer" aria-hidden="true">▼</div>
+      <div class="wheel" id="wheel">
+        <div class="wheel-label" style="--a:36deg"><span>🎳 Bolos</span></div>
+        <div class="wheel-label" style="--a:108deg"><span>🎬 Cine</span></div>
+        <div class="wheel-label" style="--a:180deg"><span>🎨 Pintura</span></div>
+        <div class="wheel-label" style="--a:252deg"><span>💃 Baile</span></div>
+        <div class="wheel-label" style="--a:324deg"><span>🚶 Caminata</span></div>
+      </div>
+      <div class="wheel-center" aria-hidden="true">❤</div>
+    </div>
+
+    <button class="btn btn-primary" id="spin-btn">¡Girar! 🎉</button>
+    <p class="progress" id="progress">0 / 5 momentos descubiertos</p>
+
+    <div class="cards-grid" id="cards-grid">
+      <!-- Las tarjetas se generan con JavaScript -->
+    </div>
+  </section>
+
+  <!-- ===== PANTALLA 3: MENSAJE FINAL ===== -->
+  <section class="screen final" id="final-screen">
+    <div class="card final-card">
+      <div class="final-heart">❤️</div>
+      <h1 class="big-title">Te quiero</h1>
+      <p class="final-text">
+        Feliz primer mes, Shadde. 💖<br /><br />
+        Gracias por este mes tan bonito a tu lado. Esta es la cita que vamos a
+        recrear juntos: <strong>bolos, cine, pintura, baile y una caminata</strong>
+        para cerrar el día perfecto. 🥹
+      </p>
+      <div class="ask-box">
+        <p>Solo te pido una cosita... 🥺👉👈</p>
+        <p class="ask-strong">Porfa, pide esas horas adicionales para el <strong>24 en la tarde</strong> 🗓️💞</p>
+      </div>
+      <button class="btn btn-primary" id="celebrate-btn">¡Sí, mi amor! 🎉</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
